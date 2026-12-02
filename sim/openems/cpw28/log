@@ -1,0 +1,38 @@
+ ---------------------------------------------------------------------- 
+ | openEMS 64bit -- version v0.37.0-87-gccb4472
+ | (C) 2010-2026 Thorsten Liebig <thorsten.liebig@gmx.de>  GPL license
+ ---------------------------------------------------------------------- 
+	Used external libraries:
+		CSXCAD -- Version: v0.7.0-11-g7a24c75
+		hdf5   -- Version: 1.14.5
+		          compiled against: HDF5 library version: 1.14.5
+		tinyxml -- compiled against: 2.6.2
+		fparser
+		boost  -- compiled against: 1_83
+		zlib   -- Version: 1.3.1
+		          compiled against: 1.3.1
+
+Create FDTD operator (compressed SSE + multi-threading)
+FDTD simulation size: 121x75x34 --> 308550 FDTD cells 
+FDTD timestep is: 3.6073e-14 s; Nyquist rate: 693 timesteps @2.00012e+10 Hz
+Excitation signal length is: 7942 timesteps (2.86491e-10s)
+Max. number of timesteps: 40000 ( --> 5.03651 * Excitation signal length)
+Create FDTD engine (compressed SSE + multi-threading)
+Setup time: 0.178984 s
+Running FDTD engine... this may take a while... grab a cup of coffee?!?
+[@        4s] Timestep:         1730 || Speed:  120.9 MC/s (  392 TS/s) || Energy: ~1.18e-17 (- 0.00dB)
+[@        8s] Timestep:         4325 || Speed:  193.1 MC/s (  626 TS/s) || Energy: ~4.52e-14 (- 0.00dB)
+[@       12s] Timestep:         7785 || Speed:  254.7 MC/s (  826 TS/s) || Energy: ~1.85e-14 (- 3.89dB)
+[@       16s] Timestep:        11245 || Speed:  265.6 MC/s (  861 TS/s) || Energy: ~2.04e-14 (- 3.45dB)
+[@       20s] Timestep:        15224 || Speed:  294.2 MC/s (  953 TS/s) || Energy: ~3.19e-14 (- 1.51dB)
+[@       25s] Timestep:        18511 || Speed:  249.8 MC/s (  810 TS/s) || Energy: ~3.27e-14 (- 1.77dB)
+Multithreaded Engine: Best performance found using 5 threads.
+[@       29s] Timestep:        22490 || Speed:  294.9 MC/s (  956 TS/s) || Energy: ~5.06e-14 (- 0.25dB)
+[@       33s] Timestep:        26123 || Speed:  275.2 MC/s (  892 TS/s) || Energy: ~5.63e-14 (- 0.00dB)
+[@       37s] Timestep:        29929 || Speed:  287.0 MC/s (  930 TS/s) || Energy: ~1.81e-14 (- 4.93dB)
+[@       41s] Timestep:        33043 || Speed:  234.1 MC/s (  759 TS/s) || Energy: ~4.02e-14 (- 1.46dB)
+[@       45s] Timestep:        36157 || Speed:  236.6 MC/s (  767 TS/s) || Energy: ~2.23e-14 (- 4.02dB)
+Time for 40000 iterations with 308550 cells : 48.9459 sec
+Speed: 252.156 MCells/s 
+RunFDTD: Warning: Max. number of timesteps was reached before the end-criteria of -50dB was reached... 
+	You may want to choose a higher number of max. timesteps... 

@@ -1,0 +1,18 @@
+* ds_closed_c2_r2000
+V1 s 0 dc 0 ac 1
+Rsrc s a 50
+C1 a v 100p
+Lp v px 120n
+Rp px 0 6.18265
+Lk v kx 36n
+Rk kx sw 1.8548
+Rsw sw 0 5
+Cin v 0 2p
+Rin v 0 2000
+.ac lin 73 168e6 240e6
+.control
+run
+wrdata out/ds_closed_c2_r2000.txt vdb(v)
+quit 0
+.endc
+.end

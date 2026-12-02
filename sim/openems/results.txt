@@ -1,0 +1,11 @@
+formula microstrip 0.35: 51.9
+ms35 cells 121x67x34 Z(2,4,6GHz)= 50.4-0.1j 50.2-0.7j 50.5-1.4j
+cpw35 cells 121x77x34 Z(2,4,6GHz)= 44.3-0.0j 44.7-0.7j 44.7-1.0j
+cpw35_fine cells 121x97x42 Z(2,4,6GHz)= 45.1+0.2j 45.2-0.6j 45.3-1.3j
+cpw28 cells 121x75x34 Z(2,4,6GHz)= 49.3-0.1j 49.3-0.7j 49.5-1.2j
+cpw25 cells 121x77x34 Z(2,4,6GHz)= 51.7-0.1j 52.2-0.7j 52.1-1.3j
+cpw35_g30 cells 121x85x34 Z(2,4,6GHz)= 48.6-0.1j 48.5-0.7j 48.9-1.3j
+cpw35_g50 cells 121x95x34 Z(2,4,6GHz)= 49.9-0.1j 49.7-0.7j 50.1-1.3j
+sma_pad cells 106 75 38 C_pF(0.5,1,1.5GHz) 2.67 2.91 3.56 ReY(mS) -0.01 -0.08 0.03
+sma_nopad cells 106 75 38 C_pF(0.5,1,1.5GHz) 0.61 0.62 0.63 ReY(mS) -0.00 -0.00 -0.00
+pad stack C pF [2.05741364 2.29669262 2.92872968]

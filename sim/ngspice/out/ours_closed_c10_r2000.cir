@@ -1,0 +1,22 @@
+* ours_closed_c10_r2000
+V1 s 0 dc 0 ac 1
+Rsrc s a 50
+Cd a 0 0.8p
+C1 a b 33p
+Ls b sx 18n
+Rs sx v 0.927398
+C5 v 0 2.7p
+Lp v px 120n
+Rp px 0 6.18265
+Lk v kx 22n
+Rk kx sw 1.13349
+Rsw sw 0 5
+Cin v 0 10p
+Rin v 0 2000
+.ac lin 73 168e6 240e6
+.control
+run
+wrdata out/ours_closed_c10_r2000.txt vdb(v)
+quit 0
+.endc
+.end
