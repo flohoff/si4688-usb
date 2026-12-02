@@ -13211,7 +13211,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "W25Q16JVSSIQ"
+		(property "Value" "W25Q80DVSSIG"
 			(at 58.42 149.86 0)
 			(effects
 				(font
@@ -13247,7 +13247,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC" "C82317"
+		(property "LCSC" "C98163"
 			(at 53.34 162.56 0)
 			(effects
 				(font
@@ -13256,7 +13256,7 @@
 				(hide yes)
 			)
 		)
-		(property "MPN" "W25Q16JVSSIQ"
+		(property "MPN" "W25Q80DVSSIG"
 			(at 53.34 162.56 0)
 			(effects
 				(font

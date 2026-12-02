@@ -10,3 +10,25 @@ USB-C DAB data receiver: STM32L412CBU6, Si4688, SPI flash. KiCad 9, 4 layers, 55
 - J3: Cortex 10-pin SWD/JTAG
 - BOOT0 pulled down
 - Parts: see BOM.md
+
+## Production assumptions (simulation)
+Order to match; otherwise re-run `sim/`.
+
+| Item | Assumed | Note |
+|---|---|---|
+| Stackup | JLC04161H-7628, 4 layers, 1.6 mm | select when ordering; not stored in board or Gerbers |
+| Material | FR-4, 7628 prepreg | Tg not modelled |
+| Dielectric constant | 4.4, all layers, all frequencies | assumed, not from JLC data |
+| Dielectric loss | none | real FR-4 has loss |
+| Prepreg (F.Cu-In1, In2-B.Cu) | 0.2104 mm | sets RF impedance |
+| Core (In1-In2) | 1.065 mm | SMA model only |
+| Outer copper | 35 um (1 oz), lossless | SMA model: zero thickness |
+| Inner copper | zero thickness, lossless | weight not modelled |
+| RF reference | In1 GND, solid | no vias in line model |
+| RF trace | 0.28 mm, 0.15 mm pour gap | about 49.3 ohm |
+| SMA pad | 2.3 mm square, 1.4 mm hole, 0.15 mm gap | about 2 pF, no spokes or connector body; 0.35 mm trace |
+| Solder mask, finish | none | mask usually lowers impedance slightly |
+| Tolerances | none, nominal only | etch, thickness, er not swept |
+
+Circuit model (ngspice): inductor Q 25 at 205 MHz, D1 0.8 pF, SMA pad 2 pF, 50 ohm source,
+switch 5 ohm closed / 0.5 pF open, chip input 1-30 pF and 300 or 2000 ohm. Not from datasheets.

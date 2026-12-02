@@ -8113,7 +8113,7 @@
 				)
 			)
 		)
-		(property "Value" "W25Q16JVSSIQ"
+		(property "Value" "W25Q80DVSSIG"
 			(at 0 3.6 90)
 			(layer "F.Fab")
 			(uuid "d7a4f55b-79eb-45d5-a124-a7ca5acdd2f5")
@@ -8148,7 +8148,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C82317"
+		(property "LCSC" "C98163"
 			(at 0 0 90)
 			(layer "F.SilkS")
 			(hide yes)
@@ -8160,7 +8160,7 @@
 				)
 			)
 		)
-		(property "MPN" "W25Q16JVSSIQ"
+		(property "MPN" "W25Q80DVSSIG"
 			(at 0 0 90)
 			(layer "F.SilkS")
 			(hide yes)

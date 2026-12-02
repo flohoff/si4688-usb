@@ -8,7 +8,7 @@
 |---|---|---|---|---|---|---|---|
 | U1 | 1 | MCU, Cortex-M4 | STM32L412CBU6 | QFN-48-1EP_7x7mm_P0.5mm_EP5.6x5.6mm | STM32L412CBU6 | [C529435](https://jlcpcb.com/partdetail/C529435) | idx 289 / web 1532 |
 | U2 | 1 | DAB receiver | SI4688-A10-GM | QFN-48-1EP_7x7mm_P0.5mm_EP5.3x5.3mm | SI4688-A10-GMR | [C2155642](https://jlcpcb.com/partdetail/C2155642) | **0 at JLC (web)** - consign or order in; DigiKey -GM 403 (web) |
-| U3 | 1 | SPI flash 16 Mbit | W25Q16JVSSIQ | SOIC-8_5.3x5.3mm_P1.27mm | W25Q16JVSSIQ | [C82317](https://jlcpcb.com/partdetail/C82317) | web 1260-8953 |
+| U3 | 1 | SPI flash 8 Mbit | W25Q80DVSSIG | SOIC-8_5.3x5.3mm_P1.27mm | W25Q80DVSSIG | [C98163](https://jlcpcb.com/partdetail/C98163) | JLC page 15472; C14086 is the same MPN with 0 stock |
 | U4 | 1 | LDO 3.3 V 600 mA | AP2112K-3.3 | SOT-23-5 | AP2112K-3.3TRG1 | [C51118](https://jlcpcb.com/partdetail/C51118) | not seen |
 | U5 | 1 | LDO 1.8 V 1 A | TLV75718PDBV | SOT-23-5 | TLV75718PDBVR | [C507270](https://jlcpcb.com/partdetail/C507270) | not seen |
 | U6 | 1 | USB ESD | USBLC6-2SC6 | SOT-23-6 | USBLC6-2SC6 | [C7519](https://jlcpcb.com/partdetail/C7519) | web 22k+ |
@@ -41,7 +41,28 @@ Total placements in schematic: 59, of which 2 DNP.
 
 - U1: STM32F072CBUx/CBT6 (C81720 = LQFP-48, idx 1345): no JTAG, other footprint for CBT6
 - U1 LQFP-48 STM32L412CBT6 (C529434): idx 5 (as C5269882, TR)
-- U3: W25Q32JVSSIQ (C179173), same footprint
+- U3: see below
+
+### U3 alternatives
+
+- Si4688 firmware about 512 KB (4 Mbit), so 8 Mbit (1 MB) is enough
+- All SOIC-8 208 mil, so same pads; 25-series pinout and commands assumed, datasheets not read
+- Stock = JLC part page, 2026-12-02
+- 150 mil parts (e.g. W25Q80DVSNIG, C401655) do not fit the footprint
+
+| Size | MPN | Maker | JLC # | Stock | Vcc | Note |
+|---|---|---|---|---|---|---|
+| 8 Mbit | GD25Q80CSIG | GigaDevice | [C79073](https://jlcpcb.com/partdetail/C79073) | 1228 | 2.7-3.6 V | |
+| 8 Mbit | GD25Q80ESIG | GigaDevice | [C2832999](https://jlcpcb.com/partdetail/C2832999) | 906 | 2.7-3.6 V | |
+| 8 Mbit | BY25D80ASSIG(T) | Boya | [C394860](https://jlcpcb.com/partdetail/C394860) | 769 | 2.7-3.6 V | |
+| 8 Mbit | GD25Q80ESIGR | GigaDevice | [C2922791](https://jlcpcb.com/partdetail/C2922791) | 377 | 2.7-3.6 V | |
+| 16 Mbit | GD25Q16ESIG | GigaDevice | [C2693492](https://jlcpcb.com/partdetail/C2693492) | 3132 | 2.7-3.6 V | |
+| 16 Mbit | XT25F16FSSIGU-S | XTX | [C42162951](https://jlcpcb.com/partdetail/C42162951) | 459 | not listed | |
+| 16 Mbit | W25Q16JVSSIQ | Winbond | [C82317](https://jlcpcb.com/partdetail/C82317) | 0 | 2.7-3.6 V | previous U3 |
+| 32 Mbit | PY25Q32HB-SUH-IR | Puya | [C22439000](https://jlcpcb.com/partdetail/C22439000) | 22080 | 2.3-3.6 V | |
+| 32 Mbit | W25Q32JVSSIQ | Winbond | [C179173](https://jlcpcb.com/partdetail/C179173) | 1080 | 2.7-3.6 V | |
+| 64 Mbit | W25Q64JVSSIQ | Winbond | [C179171](https://jlcpcb.com/partdetail/C179171) | 29164 | 2.7-3.6 V | |
+| 128 Mbit | W25Q128JVSIQ | Winbond | [C97521](https://jlcpcb.com/partdetail/C97521) | 88978 | 2.7-3.6 V | JLC basic part |
 
 ## Not from JLC
 

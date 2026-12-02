@@ -9,7 +9,7 @@ Basis tags: [ref] copied from a working design, [ds] Skyworks Si4688 data short,
 |---|---|
 | STM32L412CBU6 (U1) | Two SPI, USB FS without crystal, SWD + JTAG, 40K RAM. Firmware image is streamed, so no large MCU. QFN-48 because LQFP-48 showed ~5 in stock [jlc] |
 | SI4688-A10-GM (U2) | Requested. VA/VCORE/VMEM 1.8 V typ, VIO up to 3.6 V [ds] |
-| W25Q16JVSSIQ (U3) | 2 MB, above the ~512 KB image. 3.3 V, same rail as the MCU |
+| W25Q80DVSSIG (U3) | 1 MB, above the ~512 KB image. 3.3 V, same rail as the MCU |
 | AP2112K-3.3 (U4) | 600 mA, up to 6 V input [jlc]. SOT-23-5, fixed output |
 | TLV75718 (U5) | 1.8 V, 1 A, 5.5 V input max [jlc]. SOT-23-5. Fixed output, KiCad symbol exists |
 | USBLC6-2SC6 (U6) | USB D+/D- ESD, flow-through pinout |
