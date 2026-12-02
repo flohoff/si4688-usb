@@ -29,7 +29,7 @@ There is no buck converter on this board. VBUS 5 V -> U4 LDO -> 3V3 -> U5 LDO ->
 - 1V8 from 3V3, as in the Si4684 module schematic [ref]. U5 drops 1.5 V, not 3.2 V.
 - Cost: lower efficiency. 3V3 is (5-3.3)/5 = 34 % lost in U4, plus 1.5/3.3 = 45 % of the 1V8 power in U5.
 - U4 carries the 1V8 current too. P(U4) = 1.7 V x I: 0.17 W at 100 mA, 0.34 W at 200 mA.
-- Load current was not found in the data short, so the budget is unverified. Measure before relying on it.
+- Si4688 DAB current: 23.9+14.0+9.0 = 47 mA typ, 55 mA max at 1.8 V (datasheet table 2). P(U5) = 1.5 V x 55 mA = 0.08 W; U4 carries that plus MCU and flash.
 - Use a buck if U4 runs hot or current is high. It needs a new layout and filtering.
 
 ### LDO values
@@ -46,10 +46,10 @@ EN is tied to IN on both. Cap values are general practice; check min/max and ESR
 ### LDO layout (as routed)
 
 - U4 and U5 at the bottom edge, between USB and U2. Caps on the same side.
-- Pad distances: C1-U4 2.8 mm, C2-U4 2.5 mm, C3-U5 2.7 mm, C4-U5 2.5 mm.
+- Pad distances: 1.4 mm for C1-U4, C2-U4, C3-U5 and C4-U5.
 - VBUS is a 0.4 mm track on F.Cu. Rails are In2 zones, split 3V3 left / 1V8 right.
-- Output pads and caps reach the plane through one 0.5/0.3 mm via each. C2 and C4 connect to the regulator only via In2.
-- Known weak point: caps should sit closer and share copper with the pin, with more vias. Improve in r0.2.
+- Cap and regulator pads are joined on F.Cu (0.4 mm), then go to the plane with several 0.5/0.3 mm vias.
+- GND pins of U4/U5 connect solidly to the pour.
 
 ## Si4688 values
 
@@ -64,15 +64,28 @@ EN is tied to IN on both. Cap values are general practice; check min/max and ESR
 | R9 10k to GND | Holds RSTB low until the MCU drives it [est] |
 | R10, R11 10k up | INTB, SSB idle high [est] |
 
-Distances from pins: VCORE C20 3.1 mm, VMEM C25 3.4 mm, VA C18 3.6 mm, VIO C28 5.6 mm. VIO is the weakest.
+Distances pin to cap pad: 8.2p VCORE 1.2, VMEM 1.3, VIO 1.2, VA 1.9 mm. 2.2n and 1u sit behind at 1.8-3.8 mm,
+VIO 2.2n/1u at 4.5-5.0 mm (kept clear of the SPI lines).
+XTALO passes between the crystal pads.
 
 ## MCU and flash values
 
-- 100n per VDD pin, 1u + 100n at VDDA, 4.7u bulk: usual STM32 practice [est].
+- 100n per supply pin, 1.2-1.4 mm away (flash 1.7 mm), 1u + 100n at VDDA, 4.7u bulk: usual STM32 practice [est].
 - NRST 100n, BOOT0 10k to GND: boots from flash.
 - FL_CS, WP, HOLD 10k up: flash idle, no write protect.
 - LEDs 330R: about 3-4 mA with Vf 2 V.
 
+## Checked against Si4688-A10 datasheet Rev 1.0
+
+- Pinout 1-48, SMODE=0 for SPI, VIO 3.3 V with 1.8 V rails: match. SCLK max 10 MHz.
+- VIO/VMEM/VCORE caps to DBYP: match. Datasheet has only 2.2n per rail, ours adds 1u and 8.2p.
+- VA: datasheet draws 0.1u/2.2n/5.6p to GNDA, no ABYP wiring. Ours goes to ABYP as in both references.
+- RSTB low during power ramps, 10 us after stable: R9 pulls it down. Firmware must not raise it early.
+- Crystal 19.2 MHz is in range (n=3: 16.2-19.8). Load under 14 pF needs no external caps: C30/C31 DNP is right.
+- Land pattern: pitch 6.80-6.90 mm, EP 5.2-5.4 mm: footprint matches.
+- RF: datasheet example is a headphone antenna (100p, 120nH, 36nH), not our 33p/18nH/22nH/2.7p. Ours is from the references.
+
 ## Unverified
 
-Full Si4688 datasheet, AN851 and the LDO datasheets were not read. 0.35 mm RF track is not impedance-checked.
+Not in the datasheet: unused LOUT/ROUT and grounded NVMISO. AN649/AN851 not read, nor the LDO datasheets.
+0.35 mm RF track is not impedance-checked.
