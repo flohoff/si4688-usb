@@ -19740,7 +19740,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC" "C718672"
+		(property "LCSC" "C718671"
 			(at 325.12 165.1 0)
 			(effects
 				(font
@@ -19749,7 +19749,7 @@
 				(hide yes)
 			)
 		)
-		(property "MPN" "3225-19.2-12-10-10/A"
+		(property "MPN" "3225-19.2-10-10-10/A"
 			(at 325.12 165.1 0)
 			(effects
 				(font

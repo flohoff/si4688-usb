@@ -15,7 +15,7 @@
 | J1 | 1 | USB-C 16P receptacle | USB-C | USB_C_Receptacle_HRO_TYPE-C-31-M-12 | TYPE-C-31-M-12 | [C165948](https://jlcpcb.com/partdetail/C165948) | idx 376023 |
 | J2 | 1 | SMA female, right angle | SMA | SMA_BAT_Wireless_BWSMA-KWE-Z001 | BWSMA-KWE-Z001 | [C496551](https://jlcpcb.com/partdetail/C496551) | idx 103843 |
 | J3 | 1 | 2x5 1.27 mm header | SWD/JTAG | PinHeader_2x05_P1.27mm_Vertical | HX JN1.27-2x5P ZZ H4.9 | [C42372547](https://jlcpcb.com/partdetail/C42372547) | idx 50006; check drawing vs footprint |
-| Y1 | 1 | Crystal | 19.2MHz | Crystal_SMD_3225-4Pin_3.2x2.5mm | 3225-19.2-12-10-10/A | [C718672](https://jlcpcb.com/partdetail/C718672) | not seen; CL 12 pF (dabstick used 10 pF) |
+| Y1 | 1 | Crystal | 19.2MHz | Crystal_SMD_3225-4Pin_3.2x2.5mm | 3225-19.2-10-10-10/A | [C718671](https://jlcpcb.com/partdetail/C718671) | JLC page 2663; CL 10 pF, as dabstick |
 | F1 | 1 | PTC 500 mA | 500mA | Fuse_0603_1608Metric | 0603L050/6AR | [C7472536](https://jlcpcb.com/partdetail/C7472536) | idx 249773 |
 | D1 | 1 | Antenna ESD | PESD5V0U1UA | D_SOD-323 | PESD5V0U1UA | [C5380401](https://jlcpcb.com/partdetail/C5380401) | idx 57881; 0.8 pF |
 | D2 | 1 | LED | green | LED_0402_1005Metric | SZYY0402YG | [C434449](https://jlcpcb.com/partdetail/C434449) | idx 198244; yellow-green |

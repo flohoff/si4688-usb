@@ -17,7 +17,7 @@ Basis tags: [ref] copied from a working design, [ds] Skyworks Si4688 data short,
 | R1, R2 5.1k | USB-C Rd pull-downs: device/sink |
 | PESD5V0U1UA (D1) | 0.8 pF [jlc]. dabstick used ESD9L5.0, only 41 of a clone in the index |
 | BWSMA-KWE-Z001 (J2) | Right-angle SMA with a matching KiCad footprint [lib], 103k in index [jlc] |
-| 19.2 MHz 3225 (Y1) | Frequency and size [ref]. 12 pF because no 10 pF part was found |
+| 19.2 MHz 3225 (Y1) | Frequency and size [ref]. 10 pF as dabstick; the 12 pF C718672 had 6 in stock |
 | SZYY0402YG, XL-1005SURC | Yellow-green (Vf 1.8-2.4 V) and red. A 3 V green LED would be marginal on 3.3 V |
 
 ## Power: LDOs, no buck converter
