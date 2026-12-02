@@ -88,4 +88,4 @@ XTALO passes between the crystal pads.
 ## Unverified
 
 Not in the datasheet: unused LOUT/ROUT and grounded NVMISO. AN649/AN851 not read, nor the LDO datasheets.
-RF track (0.35 mm, 0.15 mm pour gap) simulates at about 45 ohm, see sim/. Radiated EMI not simulated.
+RF track (0.28 mm, 0.15 mm pour gap) simulates at about 49 ohm, see sim/. Radiated EMI not simulated.

@@ -2,6 +2,7 @@
 V1 s 0 dc 0 ac 1
 Rsrc s a 50
 Cd a 0 0.8p
+Cpad a 0 2p
 C1 a b 33p
 Ls b sx 18n
 Rs sx v 0.927398

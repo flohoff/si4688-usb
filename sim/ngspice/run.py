@@ -6,7 +6,7 @@ W = 2*math.pi*205e6
 def L(n, a, b, l): return f"L{n} {a} {n}x {l*1e9:g}n\nR{n} {n}x {b} {W*l/25:g}\n"
 def run(net, sw, cin, rin):
     if net == 'ours':
-        c = "Cd a 0 0.8p\nC1 a b 33p\n"+L('s','b','v',18e-9)+"C5 v 0 2.7p\n"+L('p','v','0',120e-9)+L('k','v','sw',22e-9)
+        c = "Cd a 0 0.8p\nCpad a 0 2p\nC1 a b 33p\n"+L('s','b','v',18e-9)+"C5 v 0 2.7p\n"+L('p','v','0',120e-9)+L('k','v','sw',22e-9)
     else:
         c = "C1 a v 100p\n"+L('p','v','0',120e-9)+L('k','v','sw',36e-9)
     c += "Rsw sw 0 5\n" if sw else "Rsw sw 0 1e7\nCsw sw 0 0.5p\n"
