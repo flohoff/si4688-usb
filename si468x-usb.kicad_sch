@@ -5,8 +5,10 @@
 	(uuid "dda3154b-f9a0-4212-aae0-24bbe4f2c074")
 	(paper "A3")
 	(title_block
-		(title "SI468x USB DAB data receiver")
-		(rev "0.1")
+		(title "zz-si468x-dab-usb")
+		(rev "1.0")
+		(company "Florian Lohoff <f@zz.de>")
+		(comment 1 "https://github.com/flohoff/zz-si468x-dab-usb")
 	)
 	(lib_symbols
 		(symbol "Connector_Generic:Conn_02x04_Odd_Even"

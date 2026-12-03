@@ -1,4 +1,6 @@
-# si468x-usb
+# zz-si468x-dab-usb
+Florian Lohoff <f@zz.de> - https://github.com/flohoff/zz-si468x-dab-usb
+
 USB-C DAB data receiver: STM32L412CBU6, Si4684, SPI flash. KiCad 9, 4 layers, 55 x 32 mm.
 
 - Power: USB 5 V -> 3V3 (AP2112K) -> 1V8 (TLV75718)
