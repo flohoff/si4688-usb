@@ -88,7 +88,9 @@ XTALO passes between the crystal pads.
 - Land pattern: pitch 6.80-6.90 mm, EP 5.2-5.4 mm: footprint matches.
 - RF: datasheet example is a headphone antenna (100p, 120nH, 36nH), not our 33p/18nH/22nH/2.7p. Ours is from the references.
 
+- J4 brings out LOUT, ROUT, DCLK, DFS, DOUT directly. Datasheet optionally has 2k in DCLK/DFS and 600 in DOUT, and ferrite/ESD on audio: not fitted.
+
 ## Unverified
 
-Not in the datasheet: unused LOUT/ROUT and grounded NVMISO. AN649/AN851 not read, nor the LDO datasheets.
+Not in the datasheet: grounded NVMISO. AN649/AN851 not read, nor the LDO datasheets.
 RF track (0.28 mm, 0.15 mm pour gap) simulates at about 49 ohm, see sim/. Radiated EMI not simulated.

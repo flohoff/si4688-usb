@@ -8,6 +8,8 @@ USB-C DAB data receiver: STM32L412CBU6, Si4684, SPI flash. KiCad 9, 4 layers, 55
 - USB: PA11 D-, PA12 D+ (crystal-less)
 - LEDs (active high): PB6 green, PB7 red, PB5 yellow
 - J3: Cortex 10-pin SWD/JTAG
+- J4 (audio): 1 LOUT, 2 ROUT, 3 GND, 4 GND, 5 DCLK, 6 DFS, 7 DOUT, 8 3V3
+- LOUT/ROUT are raw DAC pins: AC-couple into a high-impedance input, no headphones
 - BOOT0 pulled down; hold SW1 (BOOT) while plugging in for USB DFU (ROM bootloader)
 - PA10: 10k pull-up (R12), keeps the bootloader USART1 RX quiet
 - Parts: see BOM.md
