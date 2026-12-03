@@ -16,6 +16,7 @@
 | J2 | 1 | SMA female, right angle | SMA | SMA_BAT_Wireless_BWSMA-KWE-Z001 | BWSMA-KWE-Z001 | [C496551](https://jlcpcb.com/partdetail/C496551) | idx 103843 |
 | J3 | 1 | 2x5 1.27 mm header | SWD/JTAG | PinHeader_2x05_P1.27mm_Vertical | HX JN1.27-2x5P ZZ H4.9 | [C42372547](https://jlcpcb.com/partdetail/C42372547) | idx 50006; check drawing vs footprint |
 | Y1 | 1 | Crystal | 19.2MHz | Crystal_SMD_3225-4Pin_3.2x2.5mm | 3225-19.2-10-10-10/A | [C718671](https://jlcpcb.com/partdetail/C718671) | JLC page 2663; CL 10 pF, as dabstick |
+| SW1 | 1 | BOOT0 button | BOOT | SW_Push_1P1T_XKB_TS-1187A | TS-1187A-B-A-B | [C318884](https://jlcpcb.com/partdetail/C318884) | basic; JLC page 528608 |
 | F1 | 1 | PTC 500 mA | 500mA | Fuse_0603_1608Metric | 0603L050/6AR | [C7472536](https://jlcpcb.com/partdetail/C7472536) | idx 249773 |
 | D1 | 1 | Antenna ESD | PESD5V0U1UA | D_SOD-323 | PESD5V0U1UA | [C5380401](https://jlcpcb.com/partdetail/C5380401) | idx 57881; 0.8 pF |
 | D2 | 1 | LED | green | LED_0402_1005Metric | SZYY0402YG | [C434449](https://jlcpcb.com/partdetail/C434449) | idx 198244; yellow-green |
@@ -32,10 +33,10 @@
 | C18, C19, C22, C25, C28 | 5 | Capacitor | 8.2p | 0402 | CC0402CRNPO9BN8R2 | [C260529](https://jlcpcb.com/partdetail/C260529) | idx 108538 |
 | C30, C31 | 2 (DNP) | Capacitor | 22p DNP | 0402 | 0402CG220J500NT | [C1555](https://jlcpcb.com/partdetail/C1555) | basic; do not populate |
 | R1, R2 | 2 | Resistor | 5.1k | 0402 | 0402WGF5101TCE | [C25905](https://jlcpcb.com/partdetail/C25905) | basic |
-| R3, R6, R7, R8, R9, R10, R11 | 7 | Resistor | 10k | 0402 | 0402WGF1002TCE | [C25744](https://jlcpcb.com/partdetail/C25744) | basic |
+| R3, R6, R7, R8, R9, R10, R11, R12 | 8 | Resistor | 10k | 0402 | 0402WGF1002TCE | [C25744](https://jlcpcb.com/partdetail/C25744) | basic |
 | R4, R5 | 2 | Resistor | 330R | 0402 | 0402WGF3300TCE | [C25104](https://jlcpcb.com/partdetail/C25104) | basic |
 
-Total placements in schematic: 59, of which 2 DNP.
+Total placements in schematic: 61, of which 2 DNP.
 
 ## Substitutes
 

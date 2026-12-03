@@ -71,7 +71,9 @@ XTALO passes between the crystal pads.
 ## MCU and flash values
 
 - 100n per supply pin, 1.2-1.4 mm away (flash 1.7 mm), 1u + 100n at VDDA, 4.7u bulk: usual STM32 practice [est].
-- NRST 100n, BOOT0 10k to GND: boots from flash.
+- NRST 100n, BOOT0 10k to GND: boots from flash. SW1 pulls BOOT0 to 3V3 for the ROM bootloader.
+- R12 10k PA10 to 3V3: AN2606 leaves PA10 (USART1 RX) without pull in the bootloader. Precaution.
+- BOOT1 is no pin on L412: option bit nBOOT1, must stay 1 (AN2606 pattern 16).
 - FL_CS, WP, HOLD 10k up: flash idle, no write protect.
 - LEDs 330R: about 3-4 mA with Vf 2 V.
 

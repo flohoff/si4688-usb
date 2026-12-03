@@ -2,3 +2,4 @@ fp-info-cache
 *.kicad_prl
 si468x-usb-backups/
 ~*.lck
+PROMPT.md
