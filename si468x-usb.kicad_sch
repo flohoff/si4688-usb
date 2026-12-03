@@ -9986,10 +9986,7 @@
 		(at 236.22 83.82)
 		(uuid "1d14270b-6f54-4fe1-8b45-1328d28562a7")
 	)
-	(no_connect
-		(at 236.22 86.36)
-		(uuid "b2331359-2bd2-4c10-9c89-c2a6e6cb0222")
-	)
+	
 	(wire
 		(pts
 			(xy 236.22 88.9)
@@ -10000,6 +9997,269 @@
 			(type default)
 		)
 		(uuid "aadcf41b-8ef6-47f5-a4f3-733c8fec9efc")
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 330.2 127 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "71c1dbf7-4e52-4738-8002-d5d19b08e797")
+		(property "Reference" "R13"
+			(at 327.66 121.92 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "330R"
+			(at 327.66 124.46 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 330.2 127 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 330.2 127 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 330.2 127 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C25104"
+			(at 330.2 127 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "0402WGF3300TCE"
+			(at 330.2 127 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "01e6e8ab-947b-46ae-91d5-2668b81b74da")
+		)
+		(pin "2"
+			(uuid "3129708a-16cd-43b1-9dcd-dc634dc98c93")
+		)
+		(instances
+			(project "si468x-usb"
+				(path "/dda3154b-f9a0-4212-aae0-24bbe4f2c074"
+					(reference "R13")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 326.39 127)
+			(xy 323.85 127)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "17fd4e0c-845c-4e5a-9ab3-232570f095d2")
+	)
+	(label "LED_Y"
+		(at 323.85 127 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "8af448d4-9938-4474-ba2a-385e9afb3f2c")
+	)
+	(wire
+		(pts
+			(xy 334.01 127)
+			(xy 336.55 127)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c05b86ba-e85e-43e3-b871-92cfe74f2b89")
+	)
+	(label "LEDA3"
+		(at 336.55 127 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "4e5be14a-6e97-4869-bf89-f8d824f8b03d")
+	)
+	(symbol
+		(lib_id "Device:LED")
+		(at 360.68 127 180)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "d0c66870-36bf-4abb-a12c-06c5a2d8de7f")
+		(property "Reference" "D4"
+			(at 358.14 121.92 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "yellow"
+			(at 358.14 132.08 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "LED_SMD:LED_0402_1005Metric"
+			(at 360.68 127 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 360.68 127 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 360.68 127 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C434450"
+			(at 360.68 127 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "SZYY0402Y"
+			(at 360.68 127 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "11fe894d-a7d9-4107-8f61-eef3b69f3b12")
+		)
+		(pin "2"
+			(uuid "3ad57224-5832-4466-80c2-4b5f5a4c2201")
+		)
+		(instances
+			(project "si468x-usb"
+				(path "/dda3154b-f9a0-4212-aae0-24bbe4f2c074"
+					(reference "D4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 356.87 127)
+			(xy 354.33 127)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b7a91ca9-0026-4734-ab3a-2b576c779da3")
+	)
+	(label "LEDA3"
+		(at 354.33 127 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "b094257e-1168-4f81-bc71-53405a442695")
+	)
+	(wire
+		(pts
+			(xy 364.49 127)
+			(xy 367.03 127)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3bcd7fa5-7d32-4948-acca-a59eb046d5d5")
+	)
+	(label "GND"
+		(at 367.03 127 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "f047f1d2-30aa-43cc-b611-56f4c01407a8")
+	)
+	(label "LED_Y"
+		(at 236.22 86.36 180)
+		(effects (font (size 1.27 1.27)) (justify right bottom))
+		(uuid "56155b88-9053-4b47-a337-f65d6e2f7509")
 	)
 	(label "LED_G"
 		(at 233.68 88.9 180)

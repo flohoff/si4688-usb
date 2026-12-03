@@ -19,6 +19,7 @@ Basis tags: [ref] copied from a working design, [ds] Skyworks Si4684 datasheet,
 | BWSMA-KWE-Z001 (J2) | Right-angle SMA with a matching KiCad footprint [lib], 103k in index [jlc] |
 | 19.2 MHz 3225 (Y1) | Frequency and size [ref]. 10 pF as dabstick; the 12 pF C718672 had 6 in stock |
 | SZYY0402YG, XL-1005SURC | Yellow-green (Vf 1.8-2.4 V) and red. A 3 V green LED would be marginal on 3.3 V |
+| SZYY0402Y (D4) | Yellow, 586-588 nm, Vf about 2.4 V [jlc]. On PB5 with 330R (R13) |
 
 ## Power: LDOs, no buck converter
 

@@ -6,7 +6,7 @@ USB-C DAB data receiver: STM32L412CBU6, Si4684, SPI flash. KiCad 9, 4 layers, 55
 - SPI1 (Si4684): PA4 SSB, PA5 SCLK, PA6 MISO, PA7 MOSI, PB0 INTB, PB1 RSTB
 - SPI2 (flash): PB12 CS, PB13 SCK, PB14 MISO, PB15 MOSI
 - USB: PA11 D-, PA12 D+ (crystal-less)
-- LEDs (active high): PB6 green, PB7 red
+- LEDs (active high): PB6 green, PB7 red, PB5 yellow
 - J3: Cortex 10-pin SWD/JTAG
 - BOOT0 pulled down; hold SW1 (BOOT) while plugging in for USB DFU (ROM bootloader)
 - PA10: 10k pull-up (R12), keeps the bootloader USART1 RX quiet

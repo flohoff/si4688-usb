@@ -21,6 +21,7 @@
 | D1 | 1 | Antenna ESD | PESD5V0U1UA | D_SOD-323 | PESD5V0U1UA | [C5380401](https://jlcpcb.com/partdetail/C5380401) | idx 57881; 0.8 pF |
 | D2 | 1 | LED | green | LED_0402_1005Metric | SZYY0402YG | [C434449](https://jlcpcb.com/partdetail/C434449) | idx 198244; yellow-green |
 | D3 | 1 | LED | red | LED_0402_1005Metric | XL-1005SURC | [C25503345](https://jlcpcb.com/partdetail/C25503345) | idx 1192742 |
+| D4 | 1 | LED | yellow | LED_0402_1005Metric | SZYY0402Y | [C434450](https://jlcpcb.com/partdetail/C434450) | idx 126928; 586-588 nm |
 | L1 | 1 | RF inductor | 18nH | 0402 | LQG15HS18NJ02D | [C86060](https://jlcpcb.com/partdetail/C86060) | idx 89762 |
 | L2 | 1 | RF inductor | 120nH | 0402 | LQG15HSR12J02D | [C86067](https://jlcpcb.com/partdetail/C86067) | idx 11042 |
 | L3 | 1 | RF inductor | 22nH | 0402 | LQG15HS22NJ02D | [C12670](https://jlcpcb.com/partdetail/C12670) | idx 100488 |
@@ -34,9 +35,9 @@
 | C30, C31 | 2 (DNP) | Capacitor | 22p DNP | 0402 | 0402CG220J500NT | [C1555](https://jlcpcb.com/partdetail/C1555) | basic; do not populate |
 | R1, R2 | 2 | Resistor | 5.1k | 0402 | 0402WGF5101TCE | [C25905](https://jlcpcb.com/partdetail/C25905) | basic |
 | R3, R6, R7, R8, R9, R10, R11, R12 | 8 | Resistor | 10k | 0402 | 0402WGF1002TCE | [C25744](https://jlcpcb.com/partdetail/C25744) | basic |
-| R4, R5 | 2 | Resistor | 330R | 0402 | 0402WGF3300TCE | [C25104](https://jlcpcb.com/partdetail/C25104) | basic |
+| R4, R5, R13 | 3 | Resistor | 330R | 0402 | 0402WGF3300TCE | [C25104](https://jlcpcb.com/partdetail/C25104) | basic |
 
-Total placements in schematic: 61, of which 2 DNP.
+Total placements in schematic: 63, of which 2 DNP.
 
 ## Substitutes
 
