@@ -12069,7 +12069,7 @@
 				)
 			)
 		)
-		(property "Value" "SI4688-A10-GM"
+		(property "Value" "SI4684-A10-GM"
 			(at 0 4.8 180)
 			(layer "F.Fab")
 			(uuid "f0117828-cae8-4490-8474-09d484ccde6c")
@@ -12104,7 +12104,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C2155642"
+		(property "LCSC" "C1526088"
 			(at 0 0 180)
 			(layer "F.SilkS")
 			(hide yes)
@@ -12116,7 +12116,7 @@
 				)
 			)
 		)
-		(property "MPN" "SI4688-A10-GMR"
+		(property "MPN" "SI4684-A10-GM"
 			(at 0 0 180)
 			(layer "F.SilkS")
 			(hide yes)

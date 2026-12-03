@@ -1,6 +1,6 @@
 # Design notes
 
-Basis tags: [ref] copied from a working design, [ds] Skyworks Si4688 data short,
+Basis tags: [ref] copied from a working design, [ds] Skyworks Si4684 datasheet,
 [lib] KiCad library, [jlc] JLC part index, [est] my judgement, not checked against a datasheet.
 
 ## Part selection
@@ -8,7 +8,7 @@ Basis tags: [ref] copied from a working design, [ds] Skyworks Si4688 data short,
 | Part | Why |
 |---|---|
 | STM32L412CBU6 (U1) | Two SPI, USB FS without crystal, SWD + JTAG, 40K RAM. Firmware image is streamed, so no large MCU. QFN-48 because LQFP-48 showed ~5 in stock [jlc] |
-| SI4688-A10-GM (U2) | Requested. VA/VCORE/VMEM 1.8 V typ, VIO up to 3.6 V [ds] |
+| SI4684-A10-GM (U2) | DAB/DAB+ only is needed; in stock at JLC, the requested Si4688 was not. Same pinout. VA/VCORE/VMEM 1.8 V typ, VIO up to 3.6 V [ds] |
 | W25Q80DVSSIG (U3) | 1 MB, above the ~512 KB image. 3.3 V, same rail as the MCU |
 | AP2112K-3.3 (U4) | 600 mA, up to 6 V input [jlc]. SOT-23-5, fixed output |
 | TLV75718 (U5) | 1.8 V, 1 A, 5.5 V input max [jlc]. SOT-23-5. Fixed output, KiCad symbol exists |
@@ -29,7 +29,7 @@ There is no buck converter on this board. VBUS 5 V -> U4 LDO -> 3V3 -> U5 LDO ->
 - 1V8 from 3V3, as in the Si4684 module schematic [ref]. U5 drops 1.5 V, not 3.2 V.
 - Cost: lower efficiency. 3V3 is (5-3.3)/5 = 34 % lost in U4, plus 1.5/3.3 = 45 % of the 1V8 power in U5.
 - U4 carries the 1V8 current too. P(U4) = 1.7 V x I: 0.17 W at 100 mA, 0.34 W at 200 mA.
-- Si4688 DAB current: 23.9+14.0+9.0 = 47 mA typ, 55 mA max at 1.8 V (datasheet table 2). P(U5) = 1.5 V x 55 mA = 0.08 W; U4 carries that plus MCU and flash.
+- Si4684 DAB current: 23.9+14.0+9.0 = 47 mA typ, 55 mA max at 1.8 V (datasheet table 2). P(U5) = 1.5 V x 55 mA = 0.08 W; U4 carries that plus MCU and flash.
 - Use a buck if U4 runs hot or current is high. It needs a new layout and filtering.
 
 ### LDO values
@@ -51,7 +51,7 @@ EN is tied to IN on both. Cap values are general practice; check min/max and ESR
 - Cap and regulator pads are joined on F.Cu (0.4 mm), then go to the plane with several 0.5/0.3 mm vias.
 - GND pins of U4/U5 connect solidly to the pour.
 
-## Si4688 values
+## Si4684 values
 
 | Parts | Why |
 |---|---|
@@ -77,7 +77,7 @@ XTALO passes between the crystal pads.
 - FL_CS, WP, HOLD 10k up: flash idle, no write protect.
 - LEDs 330R: about 3-4 mA with Vf 2 V.
 
-## Checked against Si4688-A10 datasheet Rev 1.0
+## Checked against Si4684-A10 datasheet Rev 1.0
 
 - Pinout 1-48, SMODE=0 for SPI, VIO 3.3 V with 1.8 V rails: match. SCLK max 10 MHz.
 - VIO/VMEM/VCORE caps to DBYP: match. Datasheet has only 2.2n per rail, ours adds 1u and 8.2p.

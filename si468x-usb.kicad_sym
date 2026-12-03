@@ -2,7 +2,7 @@
 	(version 20241209)
 	(generator "gen")
 	(generator_version "9.0")
-	(symbol "SI4688-A10-GM"
+	(symbol "SI4684-A10-GM"
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -14,7 +14,7 @@
 				)
 			)
 		)
-		(property "Value" "SI4688-A10-GM"
+		(property "Value" "SI4684-A10-GM"
 			(at 5 34.29 0)
 			(effects
 				(font
@@ -40,7 +40,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "FM/HD/DAB/DAB+ receiver, QFN-48"
+		(property "Description" "FM/DAB/DAB+ receiver, QFN-48"
 			(at 0 0 0)
 			(effects
 				(font
@@ -49,7 +49,7 @@
 				(hide yes)
 			)
 		)
-		(symbol "SI4688-A10-GM_0_1"
+		(symbol "SI4684-A10-GM_0_1"
 			(rectangle
 				(start -20.32 33.02)
 				(end 20.32 -45.72)
@@ -62,7 +62,7 @@
 				)
 			)
 		)
-		(symbol "SI4688-A10-GM_1_1"
+		(symbol "SI4684-A10-GM_1_1"
 			(pin input line
 				(at -22.86 27.94 0)
 				(length 2.54)

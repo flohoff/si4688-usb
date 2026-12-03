@@ -5174,7 +5174,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "si468x-usb:SI4688-A10-GM"
+		(symbol "si468x-usb:SI4684-A10-GM"
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
@@ -5186,7 +5186,7 @@
 					)
 				)
 			)
-			(property "Value" "SI4688-A10-GM"
+			(property "Value" "SI4684-A10-GM"
 				(at 5 34.29 0)
 				(effects
 					(font
@@ -5212,7 +5212,7 @@
 					(hide yes)
 				)
 			)
-			(property "Description" "FM/HD/DAB/DAB+ receiver, QFN-48"
+			(property "Description" "FM/DAB/DAB+ receiver, QFN-48"
 				(at 0 0 0)
 				(effects
 					(font
@@ -5221,7 +5221,7 @@
 					(hide yes)
 				)
 			)
-			(symbol "SI4688-A10-GM_0_1"
+			(symbol "SI4684-A10-GM_0_1"
 				(rectangle
 					(start -20.32 33.02)
 					(end 20.32 -45.72)
@@ -5234,7 +5234,7 @@
 					)
 				)
 			)
-			(symbol "SI4688-A10-GM_1_1"
+			(symbol "SI4684-A10-GM_1_1"
 				(pin input line
 					(at -22.86 27.94 0)
 					(length 2.54)
@@ -15907,7 +15907,7 @@
 		(uuid "d6bbd26d-9e9b-48ac-84ac-452e5d82ae68")
 	)
 	(symbol
-		(lib_id "si468x-usb:SI4688-A10-GM")
+		(lib_id "si468x-usb:SI4684-A10-GM")
 		(at 187.96 226.06 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -15924,7 +15924,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "SI4688-A10-GM"
+		(property "Value" "SI4684-A10-GM"
 			(at 187.96 190.5 0)
 			(effects
 				(font
@@ -15960,7 +15960,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC" "C2155642"
+		(property "LCSC" "C1526088"
 			(at 187.96 226.06 0)
 			(effects
 				(font
@@ -15969,7 +15969,7 @@
 				(hide yes)
 			)
 		)
-		(property "MPN" "SI4688-A10-GMR"
+		(property "MPN" "SI4684-A10-GM"
 			(at 187.96 226.06 0)
 			(effects
 				(font
