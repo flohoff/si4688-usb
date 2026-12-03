@@ -17,7 +17,7 @@
 | J3 | 1 | 2x5 1.27 mm header | SWD/JTAG | PinHeader_2x05_P1.27mm_Vertical | HX JN1.27-2x5P ZZ H4.9 | [C42372547](https://jlcpcb.com/partdetail/C42372547) | idx 50006; check drawing vs footprint |
 | J4 | 1 | 2x4 2.54 mm header | Audio | PinHeader_2x04_P2.54mm_Vertical | PZ254V-12-8P | [C492421](https://jlcpcb.com/partdetail/C492421) | JLC page 130105; through-hole |
 | Y1 | 1 | Crystal | 19.2MHz | Crystal_SMD_3225-4Pin_3.2x2.5mm | 3225-19.2-10-10-10/A | [C718671](https://jlcpcb.com/partdetail/C718671) | JLC page 2663; CL 10 pF, as dabstick |
-| SW1 | 1 | BOOT0 button | BOOT | SW_Push_1P1T_XKB_TS-1187A | TS-1187A-B-A-B | [C318884](https://jlcpcb.com/partdetail/C318884) | basic; JLC page 528608 |
+| SW1 | 1 | BOOT0 button, 3 x 2.5 mm | BOOT | SW_SPST_B3U-1000P | B3U-1000P | [C231329](https://jlcpcb.com/partdetail/C231329) | extended; JLC page 69418 |
 | F1 | 1 | PTC 500 mA | 500mA | Fuse_0603_1608Metric | 0603L050/6AR | [C7472536](https://jlcpcb.com/partdetail/C7472536) | idx 249773 |
 | D1 | 1 | Antenna ESD | PESD5V0U1UA | D_SOD-323 | PESD5V0U1UA | [C5380401](https://jlcpcb.com/partdetail/C5380401) | idx 57881; 0.8 pF |
 | D2 | 1 | LED | green | LED_0402_1005Metric | SZYY0402YG | [C434449](https://jlcpcb.com/partdetail/C434449) | idx 198244; yellow-green |

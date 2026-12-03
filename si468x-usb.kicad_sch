@@ -10114,7 +10114,7 @@
 			(at 299.72 132.08 0)
 			(effects (font (size 1.27 1.27)))
 		)
-		(property "Footprint" "Button_Switch_SMD:SW_Push_1P1T_XKB_TS-1187A"
+		(property "Footprint" "Button_Switch_SMD:SW_SPST_B3U-1000P"
 			(at 299.72 129.54 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
@@ -10126,11 +10126,11 @@
 			(at 299.72 129.54 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
-		(property "LCSC" "C318884"
+		(property "LCSC" "C231329"
 			(at 299.72 129.54 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
-		(property "MPN" "TS-1187A-B-A-B"
+		(property "MPN" "B3U-1000P"
 			(at 299.72 129.54 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)

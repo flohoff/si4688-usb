@@ -5,6 +5,7 @@ USB-C DAB data receiver: STM32L412CBU6, Si4684, SPI flash. KiCad 9, 4 layers, 55
 
 - Power: USB 5 V -> 3V3 (AP2112K) -> 1V8 (TLV75718)
 - Layers: F.Cu / In1 GND / In2 3V3+1V8 / B.Cu
+- Mounting: 4x M2 (2.2 mm NPTH), 50 x 27 mm; 3 fiducials 1 mm / 2 mm mask
 - SPI1 (Si4684): PA4 SSB, PA5 SCLK, PA6 MISO, PA7 MOSI, PB0 INTB, PB1 RSTB
 - SPI2 (flash): PB12 CS, PB13 SCK, PB14 MISO, PB15 MOSI
 - USB: PA11 D-, PA12 D+ (crystal-less)
